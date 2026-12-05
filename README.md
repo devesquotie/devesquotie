@@ -15,7 +15,7 @@
          ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎ <img align="center" width="340" height="40" alt="haha" src="https://files.catbox.moe/qf2co7.png" />
       </br>
       <br>
-  <p style="font-size: 5px; margin-top: 2px; color: #aaa;">  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ <a href="">𝓢</a>trwpg ‎ ‎ ‎ ‎ ‎ <a href="">𝓐</a>ta ‎ ‎ ‎ ‎ ‎ <a href="">𝓟</a>rns ‎ ‎ ‎ ‎ ‎ ‎</p>
+  <p style="font-size: 5px; margin-top: 2px; color: #aaa;">  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ <a href="https://7he4dsh0t.straw.page/">𝓢</a>trwpg ‎ ‎ ‎ ‎ ‎ <a href="https://headshoot.atabook.org/">𝓐</a>ta ‎ ‎ ‎ ‎ ‎ <a href="https://en.pronouns.page/@7HE4DSH0T">𝓟</a>rns ‎ ‎ ‎ ‎ ‎ ‎</p>
   </br>
     <img align="center" width="1000" height="200" alt="haha" src="https://files.catbox.moe/ma6j5x.png" />
       </td>
