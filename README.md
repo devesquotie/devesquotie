@@ -17,7 +17,7 @@
       <br>
   <p style="font-size: 5px; margin-top: 2px; color: #aaa;">  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ <a href="https://7he4dsh0t.straw.page/">𝓢</a>trwpg ‎ ‎ ‎ ‎ ‎ <a href="https://headshoot.atabook.org/">𝓐</a>ta ‎ ‎ ‎ ‎ ‎ <a href="https://en.pronouns.page/@7HE4DSH0T">𝓟</a>rns ‎ ‎ ‎ ‎ ‎ ‎</p>
   </br>
- ‎ ‎ ‎ ‎ ‎ <a href="https://hits.sh/github.com/devesquotie/hits/"><img alt="Hits" src="https://hits.sh/github.com/devesquotie/hits.svg?label=%E2%80%8E%20%E2%80%8E%20%E2%80%8E%20%E2%80%8E%20%E2%80%8E%20rot%20%E2%80%8E%20%E2%80%8E%20%E2%80%8E%20%E2%80%8E%20%E2%80%8E&extraCount=3870&color=5b7593&labelColor=1b2141"/></a>
+<a href="https://hits.sh/github.com/devesquotie/hits/"><img alt="Hits" src="https://hits.sh/github.com/devesquotie/hits.svg?label=%E2%80%8E%20%E2%80%8E%20%E2%80%8E%20%E2%80%8E%20%E2%80%8E%20rot%20%E2%80%8E%20%E2%80%8E%20%E2%80%8E%20%E2%80%8E%20%E2%80%8E&extraCount=3870&color=5b7593&labelColor=1b2141"/></a>
     <img align="center" width="1000" height="200" alt="haha" src="https://files.catbox.moe/ma6j5x.png" />
       </td>
     </tr>
