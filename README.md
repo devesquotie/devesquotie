@@ -8,7 +8,7 @@
         <p style="font-size: 5px; margin-top: 2px; color: #aaa;">t𝓱ey 𝓬all𝓮𝓭 m𝓮</p>
         <p style="font-size: 5px; margin-top: 2px; color: #aaa;"> ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎ 𝓼avor ◞ ‎ ‎𝔪𝔯 . 𝓫ite</p>
         <p style="font-size: 5px; margin-top: 2px; color: #aaa;"> ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ 𝓽he𝔂 𝄍 h𝓮 ‎ ‎ ‎ ‎ ‎ ୨ৎ ‎ ‎ ‎ ‎ ‎ s𝔁/𝓼p5(w6)93</p>
-        <p style="font-size: 5px; margin-top: 2px; color: #aaa;"> ‎ ‎ ‎ ‎ ‎  ‎ ◜‎ ‎ ‎ ‎  ‎ 𝓶y 𝓶oo𝓷</p>
+        <p style="font-size: 5px; margin-top: 2px; color: #aaa;"> ‎ ‎ ‎ ‎ ‎  ‎ ◜‎ ‎ ‎ ‎  ‎ 𝓶y <a href="https://github.com/jellybunni">𝓶a𝓷</a> ‎ / ω \</p>
       </td>
     </tr>
   </table>
