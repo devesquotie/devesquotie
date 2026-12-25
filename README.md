@@ -32,7 +32,7 @@
       <td valign="top" style="border: 1px solid #555; border-radius: 8px; padding: 10px; text-align: left; width: 100%; min-width: 250px;">
         <details>
           <summary><b>dni</b></summary>
-          <p style="width: 50%; font-size: 12px; text-align: left;"">please do not break any of these boundaries or else i will either block or ghosting you if i found it out.<br><br> » basic criteria<br> » under 15<br> » faking illness<br> » darkshipper or problematic shit are not welcome OMFG I SWEAR<br> » homophobic , misogynistic , zionist<br> » harrasing straight ship? yea ur on this list unfortunately<br> » doublefedora & devesful shipper (respectfully no ty but u guys on HEAVY thin ice so interact with extra cautions or it would be better NOT mention it at all)<br> » jokes that including mental ill or even end themself ok ur freak ngl</p>
+          <p style="width: 50%; font-size: 5px; text-align: left;"">please do not break any of these boundaries or else i will either block or ghosting you if i found it out.<br><br> » basic criteria<br> » under 15<br> » faking illness<br> » darkshipper or problematic shit are not welcome OMFG I SWEAR<br> » homophobic , misogynistic , zionist<br> » harrasing straight ship? yea ur on this list unfortunately<br> » doublefedora & devesful shipper (respectfully no ty but u guys on HEAVY thin ice so interact with extra cautions or it would be better NOT mention it at all)<br> » jokes that including mental ill or even end themself ok ur freak ngl</p>
         </details>
       </td>
     </tr>
@@ -40,11 +40,11 @@
       <td valign="top" style="border: 1px solid #555; border-radius: 8px; padding: 10px; text-align: left; width: 100%; min-width: 250px;">
         <details>
           <summary><b>pony town / byi</b></summary>
-          <p style="width: 50%; font-size: 12px; text-align: left;""> » cuddle are always ENCOURAGE so don't be hesitant to come ^ w ^ <br> » do NOT copy or taking inspo my ponies! i am not some free copy ref that you could snitch on pin<br> ⤷ sometimes i can get a little suspicious when things look similar so if i ask about it please don’t make excuses or ignore, i might block you <br> » do not cover except friends or bf ok pls ok thank you i like glazing my own creations sometimes<br> » i don't like roleplaying on pt with others so please do not, except friends or bf aswell<br> » safe server: around bakery or spawn // indo server: fandom area or toy stash near bakery<br> » i'm awkward please interact first except i put any dni types<br> ⤷ there's very low chance i can interact when "no resp" is on my name<br> » inconsistent style and coloring sobs<br> » gifting pony are very appreciated <br> » troll/bakery pony probably not welcomed, specifically from indo server</p>
+          <p style="width: 50%; font-size: 5px; text-align: left;""> » cuddle are always ENCOURAGE so don't be hesitant to come ^ w ^ <br> » do NOT copy or taking inspo my ponies! i am not some free copy ref that you could snitch on pin<br> ⤷ sometimes i can get a little suspicious when things look similar so if i ask about it please don’t make excuses or ignore, i might block you <br> » do not cover except friends or bf ok pls ok thank you i like glazing my own creations sometimes<br> » i don't like roleplaying on pt with others so please do not, except friends or bf aswell<br> » safe server: around bakery or spawn // indo server: fandom area or toy stash near bakery<br> » i'm awkward please interact first except i put any dni types<br> ⤷ there's very low chance i can interact when "no resp" is on my name<br> » inconsistent style and coloring sobs<br> » gifting pony are very appreciated <br> » troll/bakery pony probably not welcomed, specifically from indo server</p>
         </details>
                 <details>
           <summary><b>nomination</b></summary>
-          <p style="font-size: 12px; text-align: left;""><a href="https://github.com/THE-TEMPIST">the tempest's devesto</a></p>
+          <p style="font-size: 5px; text-align: left;""><a href="https://github.com/THE-TEMPIST">the tempest's devesto</a></p>
         </details>
               <td align="center" style="border: 1px solid #555; border-radius: 8px; padding: 10px; width: 25%;">
         <img src="https://files.catbox.moe/korjb1.png" width="300" />
