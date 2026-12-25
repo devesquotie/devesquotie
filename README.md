@@ -2,7 +2,7 @@
   <table style="width: 100%; max-width: 600px; text-align: left; border-collapse: collapse;">
     <tr>
     <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;">
-      <img src="https://files.catbox.moe/clkmdm.png" alt="walltuh" width="100%" style="border-radius: 9px;" />
+      <img width="2048" height="2048" alt="Untitled532_20261225100829 (1)" src="https://github.com/user-attachments/assets/f859a9f0-7989-4aec-ae08-3d6057f9086e" "alt="walltuh" width="100%" style="border-radius: 9px;" />
     </td>
       <td align="left" width="60%" valign="middle" style="padding: 20px;">
         <img align="center" width="1000" height="200" alt="haha" src="https://files.catbox.moe/kjgjk0.png" />
