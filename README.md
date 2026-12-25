@@ -32,7 +32,7 @@
       <td valign="top" style="border: 1px solid #555; border-radius: 8px; padding: 10px; text-align: left; width: 100%; min-width: 250px;">
         <details>
           <summary><b>dni</b></summary>
-          <p style="width: 50%; font-size: 12px; text-align: left;"">please do not break any of these boundaries or else i will either block or ghosting you if i found it out.<br><br> » basic criteria<br> » under 15<br> » faking illness<br> » darkshipper or problematic shit are not welcome OMFG I SWEAR<br> » homophobic , misogynistic , zionist<br> » harrasing straight ship? yea ur on this list unfortunately<br> » doublefedora & devesful shipper (respectfully no ty but u guys on HEAVY thin ice so interact with extra cautions or it would be better NOT mention it at all)<br> » jokes that including mental ill or even ending life ok ur freak ngl</p>
+          <p style="width: 50%; font-size: 12px; text-align: left;"">please do not break any of these boundaries or else i will either block or ghosting you if i found it out.<br><br> » basic criteria<br> » under 15<br> » faking illness<br> » darkshipper or problematic shit are not welcome OMFG I SWEAR<br> » homophobic , misogynistic , zionist<br> » harrasing straight ship? yea ur on this list unfortunately<br> » doublefedora & devesful shipper (respectfully no ty but u guys on HEAVY thin ice so interact with extra cautions or it would be better NOT mention it at all)<br> » jokes that including mental ill or even end themself ok ur freak ngl</p>
         </details>
       </td>
     </tr>
