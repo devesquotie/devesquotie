@@ -15,7 +15,7 @@
          ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎  ‎ <img align="center" width="340" height="40" alt="haha" src="https://files.catbox.moe/qf2co7.png" />
       </br>
       <br>
-  <p style="font-size: 5px; margin-top: 2px; color: #aaa;">  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ <a href="https://guns.lol/7he4dsh0t">𝓰</a>uns ‎ ‎ ‎ ‎ ‎ <a href="https://headshoot.atabook.org/">𝓐</a>ta ‎ ‎ ‎ ‎ ‎ <a href="https://en.pronouns.page/@7HE4DSH0T">𝓟</a>rns ‎ ‎ ‎ ‎ ‎ ‎</p>
+  <p style="font-size: 5px; margin-top: 2px; color: #aaa;">  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ <a href="https://guns.lol/7he4dsh0t">𝓖</a>uns ‎ ‎ ‎ ‎ ‎ <a href="https://headshoot.atabook.org/">𝓐</a>ta ‎ ‎ ‎ ‎ ‎ <a href="https://en.pronouns.page/@7HE4DSH0T">𝓟</a>rns ‎ ‎ ‎ ‎ ‎ ‎</p>
   </br>
 <a href="https://hits.sh/github.com/devesquotie/hits/"><img alt="Hits" src="https://hits.sh/github.com/devesquotie/hits.svg?label=%E2%80%8E%20%E2%80%8E%20%E2%80%8E%20%E2%80%8E%20%E2%80%8E%20gray%20stuff%20%E2%80%8E%20%E2%80%8E%20%E2%80%8E%20%E2%80%8E%20%E2%80%8E&extraCount=3870&color=567d9d&labelColor=4d5358"/></a>
     <img align="center" width="1000" height="200" alt="haha" src="https://files.catbox.moe/ma6j5x.png" />
